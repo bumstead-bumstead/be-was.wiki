@@ -69,14 +69,12 @@ Java 19부터는 Virtual Thread를 지원한다. virtual thread는 운영체제�
 
 ## Reference
 
-[[Thread Concept in Java - Javatpoint](https://www.javatpoint.com/thread-concept-in-java)](https://www.javatpoint.com/thread-concept-in-java)
+Thread Concept in Java - Javatpoint : https://www.javatpoint.com/thread-concept-in-java
 
-[[[Java] JVM 알아보기 - (6) Thread, Java Thread Model](https://e-una.tistory.com/70#3.%20Green%20Thread%20vs.%20Native%20Thread)](https://e-una.tistory.com/70#3.%20Green%20Thread%20vs.%20Native%20Thread)
+Green vs Native Threads and Deprecated Methods in Java : GeeksforGeekshttps://www.geeksforgeeks.org/green-vs-native-threads-and-deprecated-methods-in-java/
 
-[[Green vs Native Threads and Deprecated Methods in Java - GeeksforGeeks](https://www.geeksforgeeks.org/green-vs-native-threads-and-deprecated-methods-in-java/)](https://www.geeksforgeeks.org/green-vs-native-threads-and-deprecated-methods-in-java/)
+Threading Models in Java | Baeldung : https://www.baeldung.com/java-threading-models
 
-[[Threading Models in Java | Baeldung](https://www.baeldung.com/java-threading-models)](https://www.baeldung.com/java-threading-models)
+Difference between User Level thread and Kernel Level thread - GeeksforGeeks : https://www.geeksforgeeks.org/difference-between-user-level-thread-and-kernel-level-thread/
 
-[[Difference between User Level thread and Kernel Level thread - GeeksforGeeks](https://www.geeksforgeeks.org/difference-between-user-level-thread-and-kernel-level-thread/)](https://www.geeksforgeeks.org/difference-between-user-level-thread-and-kernel-level-thread/)
-
-[[[Java] JVM 알아보기 - (6) Thread, Java Thread Model](https://e-una.tistory.com/70)](https://e-una.tistory.com/70)
+[Java] JVM 알아보기 - (6) Thread, Java Thread Model : https://e-una.tistory.com/70
