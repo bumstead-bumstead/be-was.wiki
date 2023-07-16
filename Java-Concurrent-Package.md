@@ -84,8 +84,8 @@ AtomicLongArray | A long array in which elements may be updated atomically.
 
 ## References
 
-[[Java의 concurrent 패키지 알아보기 (1) Lock을 사용한 동기화](https://zion830.tistory.com/57)](https://zion830.tistory.com/57)
+Java의 concurrent 패키지 알아보기 (1) Lock을 사용한 동기화 - https://zion830.tistory.com/57)](https://zion830.tistory.com/57
 
-[[java.util.concurrent (Java Platform SE 8 )](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/package-summary.html)](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/package-summary.html)
+java.util.concurrent (Java Platform SE 8 ) - https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/package-summary.html
 
-[[[Java] Callable, Future 및 Executors, Executor, ExecutorService, ScheduledExecutorService에 대한 이해 및 사용법](https://mangkyu.tistory.com/259)](https://mangkyu.tistory.com/259)
+[Java] Callable, Future 및 Executors, Executor, ExecutorService, ScheduledExecutorService에 대한 이해 및 사용법 - https://mangkyu.tistory.com/259
